@@ -9,7 +9,7 @@ Wow empire is in decent shape.
 
 Started the xpac in grand style, levelling a new fleet of toons on Hyjal server.  Sigh.
 
-Now I'm back home on Kilrogg, and recently hit 36 total max level wow toons.  24 of these are on Kilrogg.
+Now I'm back home on Kilrogg, and recently hit 41 total max level wow toons.  29 of these are on Kilrogg.
 
 I have a bunch of level 3 garrisons on Kilrogg, I should be tailoring on A Lot Of Alts (and engineering!) and processing garrison for Hexweave bags.
 

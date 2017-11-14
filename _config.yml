@@ -3,8 +3,8 @@ title: dev_blog
 email: meleneth@gmail.com
 description: > # this means to ignore newlines until "baseurl:"
   My dev ramblings, to keep me moving forward
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://yourdomain.com" # the base hostname & protocol for your site
+baseurl: "/blog/" # the subpath of your site, e.g. /blog/
+url: "http://clu.sectorfour" # the base hostname & protocol for your site
 
 # Build settings
 markdown: kramdown
