@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "This is How We Do It"
-date:   2015-10-14 22:18:42
+date:   2017-11-15 17:18:42
 categories: blog
 ---
 Pretty excited.  I'll be honest and this post is only to keep the habit of posting going, but things are going well 'in general'.
