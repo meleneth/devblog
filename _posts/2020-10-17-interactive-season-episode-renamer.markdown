@@ -7,28 +7,11 @@ categories: site
 
 {% graphviz neato %}
 digraph {
-  node [shape=circle, style=filled];
-  Tools -> SourceControl
-  SourceControl -> git
-  Tools -> Editor
-	Tools -> Databases
-	Tools -> ContinuousIntegration
-	Tools -> Documentation
-	Documentation -> Sphinx
-	Documentation -> LaTeX
-	ContinuousIntegration -> Jenkins
-	ContinuousIntegration -> TeamCity
-	ContinuousIntegration -> Ansible
-	Databases -> CouchDB
-	Databases -> PostgreSQL
-	Databases -> Redis
-  Editor -> Vim
-  Editor -> Atom
-  Languages -> Ruby
-  Languages -> Python
-  Languages -> Javascript
-  Languages -> Coffeescript
-  Languages -> Cplusplus
+node [shape=circle, style=filled];
+idle -> "main_menu"
+"main_menu" -> "season_select"
+"season_select" -> "file_select"
+"file_select" -> "unmatched_episode_select"
 }
 {% endgraphviz %}
 
