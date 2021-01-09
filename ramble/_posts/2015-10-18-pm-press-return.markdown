@@ -2,7 +2,7 @@
 layout: post
 title:  "4:52 PM press return"
 date:   2015-10-18 16:52:55
-categories: first post engine rackam jenkins
+tags: [plan, technology, Ansible, lua, jenkins, virtualization]
 ---
 This is my first blog entry for real in the new blog.
 
