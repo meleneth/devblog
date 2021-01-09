@@ -4,6 +4,20 @@ title:  "setting up jekyll on windows"
 date:   2020-10-17 22:18:32
 categories: site
 ---
+{% graphviz neato %}
+digraph {
+  node [shape=square, style=filled];
+  AudioInterface [fillcolor=red];
+  PC [fillcolor=brown];
+  TR8S [fillcolor=blue];
+  MC707 [fillcolor=blue];
+  PC -> AudioInterface [label=USB];
+  PC -> TR8S [label=USB];
+  MC707 -> AudioInterface [label=TS, color=red];
+  TR8S -> AudioInterface [label=TS, color=red];
+  AudioInterface -> MC707 [label=MIDI];
+}
+{% endgraphviz %}
 
 [RubyInstaller](https://rubyinstaller.org/downloads/)
 
