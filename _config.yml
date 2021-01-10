@@ -57,6 +57,8 @@ menu:
     url: /ramble/
   - title: Creator
     url: /creator/
+  - title: Python
+    url: /python/
   - title: C++
     url: /cplusplus/
   - title: GameGuides
