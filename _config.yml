@@ -1,13 +1,66 @@
 # Site settings
-title: dev_blog
 email: meleneth@gmail.com
-description: > # this means to ignore newlines until "baseurl:"
+description: >
   My dev ramblings, to keep me moving forward
 baseurl: "/blog/" # the subpath of your site, e.g. /blog/
 url: "http://clu.sectorfour" # the base hostname & protocol for your site
+title: My Dev Ramblings
+email: meleneth@gmail.com
+description: >
+  My Site for Learning of Awesome Things and remembering things that I've forgotten
+
+# Build settings
+theme: jekyll-theme-hydejack
+
+
+plugins:
+  - jekyll-feed
+
+# Exclude from processing.
+# The following items will not be processed, by default.
+# Any item listed under the `exclude:` key here will be automatically added to
+# the internal "default list".
+#
+# Excluded items can be processed by explicitly listing the directories or
+# their entries' file path in the `include:` list.
+#
+# exclude:
+#   - .sass-cache/
+#   - .jekyll-cache/
+#   - gemfiles/
+#   - Gemfile
+#   - Gemfile.lock
+#   - node_modules/
+#   - vendor/bundle/
+#   - vendor/cache/
+#   - vendor/gems/
+#   - vendor/ruby/
 
 # Build settings
 markdown: kramdown
 collections:
   infrastructure_guides:
     output: true
+    permalink: /:collection/:name
+  musics:
+    output: true
+    permalink: /:collection/:name
+  featured_categories:
+    permalink: /:name/
+    output: true
+  featured_tags:
+    permalink: /tag-:name/
+    output: true
+
+menu:
+  - title: Ramble
+    url: /ramble/
+  - title: Creator
+    url: /creator/
+  - title: C++
+    url: /cplusplus/
+  - title: GameGuides
+    url: /gameguides/
+  - title: TechGuides
+    url: /techguides/
+

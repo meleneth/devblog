@@ -2,7 +2,8 @@
 layout: post
 title:  "Stardew Valley Year One"
 date:   2020-10-16 21:48:22
-categories: site stardew
+categories: [guide, stardew]
+tags: [tryhard]
 ---
 
 Routine
