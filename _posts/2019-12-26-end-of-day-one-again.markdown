@@ -2,7 +2,6 @@
 layout: post
 title:  "end of day one. again."
 date:   2019-12-26 00:08:59
-categories: site
 ---
 So I got a VM installed with latest debian buster by hand from scratch installed from net .iso and all on my main machine.
 
@@ -24,5 +23,3 @@ but hey that's a great reason to never do anything right?
 so from now on, we set targets and we knock them down.  
 
 Because knocking down targets is what we do.
-
-

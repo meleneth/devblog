@@ -2,7 +2,6 @@
 layout: post
 title:  "Saturday, and what to do with it"
 date:   2015-10-31 13:39:51
-categories: default
 ---
 
 It's saturday.  Food is about to be delivered, and I have to figure out what to do for the rest of the day.

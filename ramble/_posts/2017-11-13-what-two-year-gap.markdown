@@ -2,7 +2,6 @@
 layout: post
 title:  "What two year gap"
 date:   2017-11-13 20:32:11
-categories: life blog
 ---
 
 So it's been a couple of years, time to resurrect this blog and start writing things as self motivation.

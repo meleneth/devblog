@@ -2,7 +2,6 @@
 layout: post
 title:  "Here it goes, here it goes, here it goes again"
 date:   2017-11-13 20:57:11
-categories: empire
 ---
 
 Wow empire is in decent shape.

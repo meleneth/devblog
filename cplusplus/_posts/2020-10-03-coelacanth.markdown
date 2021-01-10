@@ -2,7 +2,7 @@
 layout: post
 title:  "Coelacanth"
 date:   2020-10-03 02:51:16
-categories: site
+tags: [netcode]
 ---
 {% graphviz neato %}
 digraph {

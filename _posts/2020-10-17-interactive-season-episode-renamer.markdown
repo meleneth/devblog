@@ -2,7 +2,6 @@
 layout: post
 title:  "interactive season episode renamer"
 date:   2020-10-17 22:13:30
-categories: site
 ---
 
 {% graphviz neato %}

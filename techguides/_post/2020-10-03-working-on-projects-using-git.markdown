@@ -2,7 +2,6 @@
 layout: post
 title:  "working on projects using git"
 date:   2020-10-03 14:45:02
-categories: git examples project developers creators content artists
 ---
 
 Git is the most important piece of sofware ever written.
@@ -114,4 +113,3 @@ git pull
 git merge my_new_feature
 git push
 {% endhighlight %}
-

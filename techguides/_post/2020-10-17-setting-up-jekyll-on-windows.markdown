@@ -2,7 +2,6 @@
 layout: post
 title:  "setting up jekyll on windows"
 date:   2020-10-17 22:18:32
-categories: site
 ---
 {% graphviz neato %}
 digraph {
@@ -60,7 +59,7 @@ pacman -S mingw-w64-x86_64-graphviz
 
 and then hit 'y' and enter to install the needed package.
 
-Now, you can run 
+Now, you can run
 {% highlight bash %}
 jekyll serve
 {% endhighlight %}

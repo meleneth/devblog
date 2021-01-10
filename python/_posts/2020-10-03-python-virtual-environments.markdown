@@ -2,7 +2,6 @@
 layout: post
 title:  "python virtual environments"
 date:   2020-10-03 16:29:10
-categories: python developers
 ---
 
 The Python solution to the Multiple Libraries problem
@@ -39,5 +38,3 @@ windows
 {% highlight bash %}
 MyPython\scripts\activate.bat
 {% endhighlight %}
-
-

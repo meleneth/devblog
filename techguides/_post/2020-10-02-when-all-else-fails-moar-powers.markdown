@@ -2,7 +2,6 @@
 layout: post
 title:  "when all else fails, moar powers"
 date:   2020-10-02 18:55:52
-categories: site
 ---
 {% graphviz neato %}
 digraph {
@@ -81,4 +80,3 @@ digraph {
   B -> D [label=d];
 }
 {% endgraphviz %}
-

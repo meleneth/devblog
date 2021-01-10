@@ -4,8 +4,6 @@ title:  "poor old michael finnagin"
 date:   2020-10-02 16:08:41
 categories: begin again goals
 ---
-Find me in /home/meleneth/Documents/devblog/_posts/2020-10-02-poor-old-michael-finnagin.markdown
-
 To get started raking in cash from Google, I need an AdSense account.
 
 To get an AdSense account, I need a web page.
@@ -38,4 +36,3 @@ Topics to cover:
 * Package Store via Nexus
 * Jenkins
 * TeamCity
-

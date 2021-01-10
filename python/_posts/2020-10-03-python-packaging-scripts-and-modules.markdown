@@ -2,7 +2,7 @@
 layout: post
 title:  "python packaging scripts and modules"
 date:   2020-10-03 16:41:12
-categories: python packaging scripts modules continuous integration
+tags: [python, packaging, scripts, modules, continuous integration]
 ---
 
 Developer mode for module development
@@ -56,4 +56,3 @@ Not much to say about these, you'll want to provide your own values.
   package_dir={'': 'src'},
 {% endhighlight %}
 These tell the packaging system what directory to search for module files.
-
