@@ -2,8 +2,8 @@
 email: meleneth@gmail.com
 description: >
   My dev ramblings, to keep me moving forward
-baseurl: "/blog/" # the subpath of your site, e.g. /blog/
-url: "http://clu.sectorfour" # the base hostname & protocol for your site
+baseurl: "/" # the subpath of your site, e.g. /blog/
+url: "https://sec7or.com" # the base hostname & protocol for your site
 title: My Dev Ramblings
 email: meleneth@gmail.com
 description: >
