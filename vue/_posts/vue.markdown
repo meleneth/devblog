@@ -2,7 +2,7 @@
 layout: post
 title:  Vue.js
 date:   2021-11-21 15:59:11
-categories: Guides
+categories: Guides Vue
 location: /Vue/vue/
 ---
 
@@ -37,8 +37,9 @@ yarn add @heroicons/vue
 
 {% highlight vue %}
 <template lang="pug">
+h1 {{ pageTitle }}
+p.some_class It was a day!
 </template>
-
 <script lang="coffee">
 import { ref } from 'vue'
 import { mapState, mapActions, mapGetters } from 'vuex'
@@ -46,20 +47,10 @@ import { mapState, mapActions, mapGetters } from 'vuex'
 # @ is an alias to /src
 import HelloWorld from '@/components/HelloWorld.vue'
 
-
 export default
   name: 'App',
   components: {
-    Disclosure,
-    DisclosureButton,
-    DisclosurePanel,
-    Menu,
-    MenuButton,
-    MenuItem,
-    MenuItems,
-    BellIcon,
-    MenuIcon,
-    XIcon,
+    HelloWorld
   }
   computed:
     pageTitle: ->
@@ -69,4 +60,3 @@ export default
 <style>
 </style>
 {% endhighlight %}
-

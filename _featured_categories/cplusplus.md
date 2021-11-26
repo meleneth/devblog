@@ -11,3 +11,4 @@ When I started programming in C using a C++ compiler I hated the thought of defi
 
 I've grown a bit since then.
 
+So has C++, and it's been amazing to watch.
