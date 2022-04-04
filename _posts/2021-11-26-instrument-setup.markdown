@@ -4,6 +4,9 @@ title:  Instrument Setup
 date:   2021-11-26 02:50:11
 categories: music
 ---
+
+Heres my current wiring diagram for my setup
+
 {% graphviz neato %}
 digraph {
   node [shape=square, style=filled];

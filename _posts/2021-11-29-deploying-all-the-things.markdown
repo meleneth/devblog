@@ -117,6 +117,8 @@ server {
 
     passenger_ruby /usr/bin/ruby3.0;
 }
+{% endhighlight %}
+
 FIXME rest of content
 ## build command
 # The Reverse Proxy Server
