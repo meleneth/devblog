@@ -1,0 +1,49 @@
+---
+layout: post
+title:  "now"
+date:   2022-04-04 20:53:56
+categories: site
+---
+# Make Smaller Things
+
+V wants a caloric inventory
+
+how is vuehelper used to create a simple inventory
+
+I need help - I don't know what questions to ask to get the answers you need
+- barcodes (we have 2 different readers)
+- menus, not food logs (ends up being food log anyways but whatever)
+- expiration for fresh foods
+- safe storage dates for long-term items
+
+- freezer
+- fridge
+- cool and dark
+
+- sealed for individual use
+- glycemic index
+- portion sizes
+- integrate with online data sources
+- this is what I ate when
+- this is when I'm going to eat what
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, now"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+"vuehelper.sectorfour"      -> "mise en place"
+GraphQL    -> "mise en place"
+WebServer1 -> "mise en place"
+WebServer2 -> "mise en place"
+WebServer3 -> "mise en place"
+}
+{% endgraphviz %}
