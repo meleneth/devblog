@@ -12,6 +12,7 @@ description: >
 # Build settings
 theme: minima
 
+collections_dir: collections
 
 plugins:
   - jekyll-feed
@@ -39,6 +40,9 @@ plugins:
 # Build settings
 markdown: kramdown
 collections:
+  game_guides:
+    output: true
+    permalink: /:collection/:name
   infrastructure_guides:
     output: true
     permalink: /:collection/:name

@@ -12,7 +12,7 @@ def blog_path
 end
 
 def posts_path
-  blog_path.join '_posts'
+  blog_path.join 'collections', '_posts'
 end
 
 def normalized_filename(filename)

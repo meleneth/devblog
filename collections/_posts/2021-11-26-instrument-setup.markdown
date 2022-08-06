@@ -13,7 +13,7 @@ digraph {
   AudioInterface [fillcolor=red];
   MC707 [label="MC707\lch1-8\r", fillcolor=blue];
   MOTU [label="MOTU\l", fillcolor=green];
-  Minibrute2S [label="Minibrute2S\lch??\r", fillcolor=blue];
+  Minibrute2S [label="Minibrute2S\lch13\r", fillcolor=blue];
   MinilogueXd [label="MinilogueXd\lch11\r", fillcolor=blue];
   PC [fillcolor=brown];
   Peak [label="Peak\lch10\r", fillcolor=blue];

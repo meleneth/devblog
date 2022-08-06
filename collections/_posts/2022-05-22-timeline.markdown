@@ -1,0 +1,85 @@
+---
+layout: post
+title:  "timeline"
+date:   2022-05-22 14:18:08
+categories: site
+---
+
+[user search](http://timeline.applica.tion/api/user_search.json)
+[User 1](http://timeline.applica.tion/api/user/1.json)
+[Organization](http://timeline.applica.tion/api/organization.json)
+
+[chronolabe](http://chronolabe.applica.tion/api/timeline.json)
+
+So I wrote a gem called Structural Integrity.
+
+Right now it just stores a couple of glorified aliases to my preferred rails project creation configs, but it has a vision of being a maintainer's helper for bringing all my codebases in line to what I think a 'good codebase' is.
+
+it should be able to one change at a time (w/git commits) create and enable various features.
+
+Some gems just adding them to the Gemfile is enough, others need you to run commands, i.e. RSpec.
+
+so I hacked on it for a while and got to the point where I created the Timeline project with it.
+
+This will be a ruby on rails API powering the backend of Calendar, but for right now it's just an API server running ruby latest rails latest on puma latest docker and kubernetes.
+
+I haven't yet taught StrucInt about Dockerfile, but that should come soon.
+
+Rails switched secret key base stuff to using credentials.  
+
+I also struggled with getting the port number setup right.
+
+All of these things are working at the moment.
+
+Now it is time to add New Relic monitoring to the app.
+[instructions](https://docs.newrelic.com/docs/apm/agents/ruby-agent/installation/install-new-relic-ruby-agent/)
+
+{% highlight bash %}
+bundle add newrelic_rpm
+{% endhighlight %}
+
+and drop the config file in config/newrelic.yml
+
+had an issue where I thought it got added to bundler but that was in another repo, and after that I started getting [data](https://onenr.io/0kjnLzZBawo).
+
+I was flabbergasted at how much data I'm using out of the box, I have prod and dev servers w/infrastructure monitoring and am near the monthly data ingest limit.  This is unacceptable, but I'm going to ignore it for now because the daily quest is too important.
+
+I'm pretty happy with the name of the service I came up that will connect to timeline for graphql reasons - Chronolabe (like Astrolabe, but for time not stars).  If I have to explain it, is it still so delightful?
+
+Meh.
+
+so.  once more into the breach.
+
+1. Add to DNS
+2. Create Project
+
+V wanted to know about Gemfile and package.json being equivalent across ruby and node.js, respectively
+
+so now Chronolabe is requesting [data](https://chronolabe.applica.tion/api/timeline.json)
+
+[timeline](https://onenr.io/07j97BGpxwO)
+
+Find me in /home/meleneth/Documents/devblog/collections/_posts/2022-05-22-timeline.markdown
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, timeline"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+Kafka      -> "Service Mesh"
+GraphQL    -> "Service Mesh"
+WebServer1 -> "Service Mesh"
+WebServer2 -> "Service Mesh"
+WebServer3 -> "Service Mesh"
+}
+{% endgraphviz %}
