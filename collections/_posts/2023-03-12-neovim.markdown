@@ -1,0 +1,131 @@
+---
+layout: post
+title:  "neovim"
+date:   2023-03-12 20:45:46
+categories: site
+---
+
+To edit neovim startup settings on my windows desktop:
+{% highlight vimscript %}
+nvim C:\Users\melen\AppData\Local\nvim\init.vim
+{% endhighlight %}
+
+
+commands: 
+1. ':checkhealth' - scan for language integrations and provide guidance for what to install
+1. ':PlugUpdate' - download plugin updates
+1. ':NvimTreeToggle' - toggle the nvim tree on or off
+
+Using a different vim than direct from the source of Bram Moolenaar feels weird.
+
+Need to watch out for things going slow, vim editing is all about programming at the speed of thought
+
+This is the init.vim we're starting with
+{% highlight vimscript %}
+" Plugins will be downloaded under the specified directory.
+call plug#begin(has('nvim') ? stdpath('data') . '/plugged' : '~/.vim/plugged')
+
+" Declare the list of plugins.
+Plug 'tpope/vim-sensible'
+Plug 'junegunn/seoul256.vim'
+Plug 'nvim-tree/nvim-web-devicons' " optional, for file icons
+Plug 'nvim-tree/nvim-tree.lua'
+
+
+" List ends here. Plugins become visible to Vim after this call.
+call plug#end()
+
+
+lua << EOF
+-- examples for your init.lua
+
+-- disable netrw at the very start of your init.lua (strongly advised)
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
+-- set termguicolors to enable highlight groups
+vim.opt.termguicolors = true
+
+-- empty setup using defaults
+require("nvim-tree").setup()
+
+-- OR setup with some options
+require("nvim-tree").setup({
+  sort_by = "case_sensitive",
+  renderer = {
+    group_empty = true,
+  },
+  filters = {
+    dotfiles = true,
+  },
+})
+EOF
+{% endhighlight %}
+
+That's just where we're starting tho, so here's some more progress
+
+{% highlight vimscript %}
+" Plugins will be downloaded under the specified directory.
+call plug#begin(has('nvim') ? stdpath('data') . '/plugged' : '~/.vim/plugged')
+
+" Declare the list of plugins.
+Plug 'tpope/vim-sensible'
+Plug 'tpope/vim-sleuth'
+Plug 'junegunn/seoul256.vim'
+Plug 'nvim-tree/nvim-web-devicons' " optional, for file icons
+Plug 'nvim-tree/nvim-tree.lua'
+
+
+" List ends here. Plugins become visible to Vim after this call.
+call plug#end()
+
+
+lua << EOF
+-- examples for your init.lua
+
+-- disable netrw at the very start of your init.lua (strongly advised)
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
+-- set termguicolors to enable highlight groups
+vim.opt.termguicolors = true
+
+-- empty setup using defaults
+require("nvim-tree").setup()
+
+-- OR setup with some options
+require("nvim-tree").setup({
+  sort_by = "case_sensitive",
+  renderer = {
+    group_empty = true,
+  },
+  filters = {
+    dotfiles = true,
+  },
+})
+EOF
+{% endhighlight %}
+Find me in /home/meleneth/Documents/devblog/collections/_posts/2023-03-12-neovim.markdown
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, neovim"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+Kafka      -> "Service Mesh"
+GraphQL    -> "Service Mesh"
+WebServer1 -> "Service Mesh"
+WebServer2 -> "Service Mesh"
+WebServer3 -> "Service Mesh"
+}
+{% endgraphviz %}
