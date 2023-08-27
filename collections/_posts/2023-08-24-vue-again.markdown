@@ -1,0 +1,50 @@
+---
+layout: post
+title:  "vue again"
+date:   2023-08-24 22:08:45
+categories: site
+---
+[dev link](http://localhost:5173/)
+{% highlight bash %}
+npm create vue@latest
+{% endhighlight %}
+{% highlight bash %}
+√ Add TypeScript? ... Yes
+√ Add JSX Support? ... No
+√ Add Vue Router for Single Page Application development? ... Yes
+√ Add Pinia for state management? ... Yes
+√ Add Vitest for Unit Testing? ... Yes
+√ Add an End-to-End Testing Solution? » Playwright
+√ Add ESLint for code quality? ... Yes
+√ Add Prettier for code formatting? ... Yes
+{% endhighlight %}
+{% highlight bash %}
+minion tailwind
+git add .
+git commit -m "Add tailwind support"
+{% endhighlight %}
+
+Find me in /home/meleneth/Documents/devblog/collections/_posts/2023-08-24-vue-again.markdown
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, vue again"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+Kafka      -> "Service Mesh"
+GraphQL    -> "Service Mesh"
+WebServer1 -> "Service Mesh"
+WebServer2 -> "Service Mesh"
+WebServer3 -> "Service Mesh"
+}
+{% endgraphviz %}
