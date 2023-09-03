@@ -23,28 +23,10 @@ minion tailwind
 git add .
 git commit -m "Add tailwind support"
 {% endhighlight %}
-
-Find me in /home/meleneth/Documents/devblog/collections/_posts/2023-08-24-vue-again.markdown
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, vue again"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
+[vue component library](https://www.freecodecamp.org/news/how-to-create-and-publish-a-vue-component-library-update/)
+{% highlight bash %}
+npm create vite@latest mel-
+git add .
+git commit -m "Add tailwind support"
 {% endhighlight %}
 
-and graphviz visualizations:
-
-{% graphviz neato %}
-digraph {
-node [shape=circle, style=filled];
-Kafka      -> "Service Mesh"
-GraphQL    -> "Service Mesh"
-WebServer1 -> "Service Mesh"
-WebServer2 -> "Service Mesh"
-WebServer3 -> "Service Mesh"
-}
-{% endgraphviz %}

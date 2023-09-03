@@ -37,6 +37,8 @@ categories: #{categories}
 ---
 Find me in #{post_filename(name, date)}
 
+[example link](http://example.org)
+
 Jekyll also offers powerful support for code snippets:
 
 {% highlight ruby %}
@@ -71,5 +73,5 @@ File.open(post_filename(post_name, date), "a") do |f|
 end
 
 puts "Generated content in"
-puts "vim #{post_filename post_name, date}"
+puts "nvim #{post_filename post_name, date}"
 
