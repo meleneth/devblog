@@ -1,0 +1,45 @@
+---
+layout: post
+title:  "music man"
+date:   2023-10-21 15:28:52
+categories: site
+---
+Here we go, here we go, here we go again.
+
+Let's go.
+
+TR8-S is the first target, we need to be able to change the pattern from ableton since it starts up with sounds which is unpleasant.
+
+We *could* just have it always start on a blank pattern, but we're not here to do things the easy way.
+
+slight sidetrack to update to 3.0.0 firmware
+
+
+
+
+Find me in /home/meleneth/Documents/devblog/collections/_posts/2023-10-21-music-man.markdown
+
+[example link](http://example.org)
+
+Jekyll also offers powerful support for code snippets:
+
+{% highlight ruby %}
+def print_hi(name)
+  puts "Hi, music man"
+end
+print_hi('Tom')
+#=> prints 'Hi, Tom' to STDOUT.
+{% endhighlight %}
+
+and graphviz visualizations:
+
+{% graphviz neato %}
+digraph {
+node [shape=circle, style=filled];
+Kafka      -> "Service Mesh"
+GraphQL    -> "Service Mesh"
+WebServer1 -> "Service Mesh"
+WebServer2 -> "Service Mesh"
+WebServer3 -> "Service Mesh"
+}
+{% endgraphviz %}
