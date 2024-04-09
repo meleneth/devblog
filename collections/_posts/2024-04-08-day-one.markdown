@@ -1,0 +1,17 @@
+---
+layout: post
+title:  "day one"
+date:   2024-04-08 16:33:27
+categories: site
+---
+
+It's not going well.
+
+Just not be depressed and get shit done apparently isn't a thing.
+Dunno if I can list my way out.
+
+but first.. a word from our sponsers.
+
+Mobilis really needs the port assignment fixed.  it's childs play, do it so we can find where the next break is.
+
+
